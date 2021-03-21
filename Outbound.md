@@ -1,0 +1,1 @@
+Please [click here](https://axieum.gitbook.io/chatter-for-minecraft) to continue to the wiki.
